@@ -1,8 +1,11 @@
 ## Hi there 👋
 ## I am Nedier, a Tech Leader based in United States of America.
-I lead and build teams that build software products (Mobile and Web), API & Enterprise Platforms.
+I lead and build teams that deliver great-quality software products (Mobile and Web), API & Enterprise Platforms.
+
 In my spare time, I enjoy designing and building applications simply for the love of creating. Lately, I've been particularly focused on AI, experimenting with different AI-powered applications and exploring how to leverage Large Language Models (LLMs) to improve and transform the Software Development Lifecycle (SDLC).
+
 I'm currently spending most of my time exploring Claude and its capabilities, with plans to dive deeper into other models and tools, including Grok, OpenAI Codex, and Google Gemini. I'm especially interested in discovering new ways to integrate AI into the development process, enhance productivity, and rethink how software gets built.
+
 My main tech stack and programming languages are C++, Java, Python, React and Typescript.
 
 👯 I'm always open to collaborating on interesting projects and contributing to both private and open-source initiatives. If you're working on something exciting and think my skills or interests could be a good fit, I'd love to connect and explore how we can work together.
