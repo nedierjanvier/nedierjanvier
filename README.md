@@ -1,5 +1,7 @@
 Hello there 👋
+
 I am Nedier, a Tech Leader based in United States of America.
+
 I lead and build teams that deliver great-quality software products (Mobile and Web), API & Enterprise Platforms.
 
 In my spare time, I enjoy designing and building applications simply for the love of creating. Lately, I've been particularly focused on AI, experimenting with different AI-powered applications and exploring how to leverage Large Language Models (LLMs) to improve and transform the Software Development Lifecycle (SDLC).
