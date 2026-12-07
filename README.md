@@ -17,7 +17,7 @@ Feel free to reach out at nedsocial@gmail.com. I'm always happy to connect, exch
 ⚡ Fun fact about me:
   - I Love coffee: A hot latte is my go to drink
   - I played soccer in college, I currently coach my son's team
-  - I enjoy action movies and love spending time with families 
+  - I enjoy great action movies and love spending time with family and friends 
 <!--
 **nedierjanvier/nedierjanvier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
