@@ -15,7 +15,7 @@ My main tech stack and programming languages are C++, Java, Python, React and Ty
 Feel free to reach out at nedsocial@gmail.com. I'm always happy to connect, exchange ideas, and build something meaningful together!
 
 ⚡ Fun fact about me:
-  - I Love coffee: A hot latte is my go to drink
+  - I Love coffee: A hot honey cinnamon latte is my go to drink
   - I played soccer in college, I currently coach my son's team
   - I enjoy great action movies and love spending time with family and friends 
 <!--
