@@ -1,6 +1,6 @@
 Hello there 👋
 
-I am Nedier, a Tech Leader based in United States of America.
+I'm Nedier, a Tech Leader based in United States of America.
 
 I lead and build teams that deliver high-quality software products (Mobile and Web), large-scale APIs & Enterprise Platforms.
 
